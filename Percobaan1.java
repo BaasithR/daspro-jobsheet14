@@ -1,4 +1,4 @@
-// Fungsi Rekursif
+
 public class Percobaan1 {
     static int faktorialRekursif (int n) {
         if (n == 0) {
